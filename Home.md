@@ -1,2 +1,2 @@
-## Welcome to the AP-CS-A wiki! \
+### Welcome to the AP-CS-A wiki!
 Answered questions coming soon...
