@@ -1,4 +1,3 @@
 ### Welcome to the AP-CS-A wiki!
 
-1. How do I print in Java? \
-   a. To print "Hello, World!" in java, you type: System.out.println("Hello, World!");
+1. [How do I print in Java?](https://github.com/i-am-zach/AP-CS-A/issues/1#issuecomment-675687095)
