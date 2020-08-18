@@ -1,2 +1,4 @@
 ### Welcome to the AP-CS-A wiki!
-Answered questions coming soon...
+\
+1. How do I print in Java? 
+   a. To print "Hello" in java, you type: System.out.println("Hello");\
