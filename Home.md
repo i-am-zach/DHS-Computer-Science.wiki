@@ -1,3 +1,5 @@
 ## Welcome to the AP-CS-A wiki!
-### Unit 1
-1. [How do I print in Java?](https://github.com/i-am-zach/AP-CS-A/issues/1#issuecomment-675687095)
+Each link will take you to a page that has answered questions about that unit.
+***
+
+### [Unit 1](https://github.com/i-am-zach/AP-CS-A/tree/master/unit%201)
